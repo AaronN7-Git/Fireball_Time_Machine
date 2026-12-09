@@ -3,7 +3,7 @@ Name:        Aaron Nahous
 Class:       CS 230-6    
 Data:        NASA Fireballs (1988-2026), nasa_fireballs.csv
              Source: NASA/JPL Center for Near-Earth Object Studies, Fireball Data
-URL:         [Streamlit Cloud link once published]
+URL:         [https://fireballtimemachine.streamlit.app/]
 Description: The Fireball Time Machine lets a user enter their birthday to explore the bright fireballs
             (meteors) that exploded in the Earth's atmosphere around the date entered and in their birth year.
             It details where each happened, how powerful they were compared to other well known explosive events and items
@@ -53,11 +53,13 @@ import datetime
 import pydeck as pdk
 import matplotlib.pyplot as plt
 
-#[DEPLOY] - published on Streamlit Community Cloud: <your app URL>
+#[DEPLOY] - published on Streamlit Community Cloud: https://fireballtimemachine.streamlit.app/
 # Dependencies: requirements.txt lists streamlit, pandas, pydeck and matplotlib so the
 # server installs them. Files: the CSV is uploaded next to the app and read with a
 # relative path; the file name is all lowercase because the server is case-sensitive.
-# [Add anything that went wrong during deployment and how you fixed it]
+# For some reason the requirements.txt file was empty after uploading so I had to go into Github 
+# and edit the file there to put in the relevant lines to make the app work.
+# the lines I needed to enter were the following, each on their own line: streamlit, pandas, pydeck, matplotlib
 
 DATA_FILE = "nasa_fireballs.csv"   # relative path: keep the CSV in the same folder as the app
 FIRST_FULL_YEAR = 1994   # records before 1994 are very sparse (5 fireballs from 1988-1993)
